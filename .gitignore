@@ -9,3 +9,7 @@ __pycache__/
 .vscode/
 .idea/
 *.iml
+
+# Local test input and output
+/input.txt
+/output.txt
