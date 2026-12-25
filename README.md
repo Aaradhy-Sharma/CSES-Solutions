@@ -12,7 +12,7 @@ Each problem has its own folder inside its category, named `<task ID>-<problem-n
     └── Main.java
 ```
 
-To start a problem, create its folder and copy in the files from [`templates`](templates).
+Every problem already has a folder with an empty `solution.py` and `Main.java`. To start one, copy in the code from [`templates`](templates).
 
 ## Running a solution
 
